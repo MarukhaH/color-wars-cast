@@ -23,16 +23,16 @@ Which part costs the most: input. The game used 70,530 input tokens but only 3,9
 
 I compared: Puck and Charon, with the same persona (Nova), on the same game (`r01-s01`).
 
-|                               | Option A: Puck                      | Option B: Charon                   |
-| ----------------------------- | ----------------------------------- | ---------------------------------- |
-| Cost per game                 | $0.196                              | $0.169                             |
-| Cost per line                 | $0.0103                             | $0.0099                            |
-| Audio seconds per game        | 154.7                               | 148.6                              |
-| Latency (average)             | 833 ms                              | 915 ms                             |
-| Lines in the broadcast        | 19                                  | 17                                 |
-| Which sounded better, and why | Puck sounded better to me (my pick) | Charon did not sound as good to me |
+|                               | Option A: Puck                          | Option B: Charon                                   |
+| ----------------------------- | --------------------------------------- | -------------------------------------------------- |
+| Cost per game                 | $0.196                                  | $0.169                                             |
+| Cost per line                 | $0.0103                                 | $0.0099                                            |
+| Audio seconds per game        | 154.7                                   | 148.6                                              |
+| Latency (average)             | 833 ms                                  | 915 ms                                             |
+| Lines in the broadcast        | 19                                      | 17                                                 |
+| Which sounded better, and why | Puck sounded clearer and more energetic | Charon was less clear and less energetic than Puck |
 
-Which is cheaper? Charon is cheaper by $0.027 a game (about 14%). Most of the gap is that Charon said 2 fewer lines and 6 fewer seconds of audio, so it also re-heard less audio. The cost per line is almost the same ($0.0103 vs $0.0099), so the voice itself does not change the price. Which is better? Puck, in my listening. Is the better one worth its cost? Yes: the 14% gap is under 3 cents a game, so I would choose the voice that sounds better, not the cheaper one. This is one run of each, so some of the gap could be chance.
+Which is cheaper? Charon is cheaper by $0.027 a game (about 14%). Most of the gap is that Charon said 2 fewer lines and 6 fewer seconds of audio, so it also re-heard less audio. The cost per line is almost the same ($0.0103 vs $0.0099), so the voice itself does not change the price. Which is better? Puck, because it sounded clearer and more energetic. Is the better one worth its cost? Yes: the 14% gap is under 3 cents a game, so I would choose the voice that sounds better, not the cheaper one. This is one run of each, so some of the gap could be chance.
 
 ## 3. My price
 
